@@ -1,0 +1,55 @@
+import type { VirtualFence } from '@/types'
+
+export const SEED_FENCES: VirtualFence[] = [
+  {
+    id: 'fence-01',
+    name: 'Restricted Zone - Sector 07',
+    type: 'Virtual Fence',
+    cameraId: 'CAM-07',
+    sector: 'Sector-07',
+    points: [
+      { x: 53.5, y: 32.5 },
+      { x: 57.5, y: 31.8 },
+      { x: 58.2, y: 36.4 },
+      { x: 54.0, y: 37.2 },
+    ],
+    ruleHuman: 'CRITICAL',
+    ruleVehicle: 'HIGH',
+    createdAt: '2026-07-01T06:00:00.000Z',
+    active: true,
+  },
+  {
+    id: 'fence-02',
+    name: 'Patrol Corridor - Riverine Belt',
+    type: 'Patrol Corridor',
+    cameraId: 'CAM-13',
+    sector: 'Sector-09',
+    points: [
+      { x: 62.0, y: 58.5 },
+      { x: 66.5, y: 59.0 },
+      { x: 66.0, y: 63.5 },
+      { x: 61.5, y: 63.0 },
+    ],
+    ruleHuman: 'MEDIUM',
+    ruleVehicle: 'MEDIUM',
+    createdAt: '2026-07-10T06:00:00.000Z',
+    active: true,
+  },
+  {
+    id: 'fence-03',
+    name: 'Restricted Zone - Northern Ridge',
+    type: 'Restricted Zone',
+    cameraId: 'CAM-01',
+    sector: 'Sector-04',
+    points: [
+      { x: 59.5, y: 7.5 },
+      { x: 63.5, y: 7.0 },
+      { x: 64.0, y: 11.5 },
+      { x: 60.0, y: 12.0 },
+    ],
+    ruleHuman: 'HIGH',
+    ruleVehicle: 'HIGH',
+    createdAt: '2026-06-20T06:00:00.000Z',
+    active: true,
+  },
+]
